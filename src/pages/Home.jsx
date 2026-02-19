@@ -5,7 +5,7 @@ import Service from "../components/Service";
 import ContactCTA from "../components/ContactCTA";
 import InstagramStrip from "../components/InstagramStrip";
 import Footer from "../components/Footer";
-import WhatsAppButton from "../components/WhatsappButton";
+import WhatsAppButton from "../components/WhatsAppButton";
 import GalleryComponent from "../components/GalleryComponent";
 import WaveDivider from "../components/WaveDivider";
 
@@ -32,3 +32,4 @@ const Home = () => {
 };
 
 export default Home;
+
